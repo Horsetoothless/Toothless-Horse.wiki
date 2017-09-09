@@ -1,0 +1,2 @@
+Welcome to the Toothless-Horse wiki!
+still downloading the growing blocklist and want to start a basic ethereum mining program on my machine before investing in a dedicated machine for it.and came across this site while researching the net
